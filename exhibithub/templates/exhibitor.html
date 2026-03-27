@@ -1,0 +1,26 @@
+<h2>{{exhibitor.name}}</h2>
+
+<p>{{exhibitor.description}}</p>
+
+<p><a href="{{exhibitor.website}}">Website</a></p>
+
+{% if exhibitor.image %}
+<img src="/static/uploads/{{exhibitor.image}}" width="200">
+{% endif %}
+
+{% if exhibitor.video %}
+<iframe width="400" height="250"
+src="{{exhibitor.video.replace('watch?v=', 'embed/') }}">
+</iframe>
+{% endif %}
+
+<hr>
+
+<h3>Related Sessions</h3>
+
+{% for s in exhibitor.sessions %}
+    <p><b>{{s.title}}</b></p>
+    <p>{{s.description}}</p>
+{% else %}
+    <p>No sessions available</p>
+{% endfor %}

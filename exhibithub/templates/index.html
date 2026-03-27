@@ -1,0 +1,10 @@
+<h1>Exhibitors</h1>
+
+<a href="/register">Register</a> |
+<a href="/admin">Admin</a>
+
+<hr>
+
+{% for e in exhibitors %}
+    <h3><a href="/exhibitor/{{e.id}}">{{e.name}}</a></h3>
+{% endfor %}
