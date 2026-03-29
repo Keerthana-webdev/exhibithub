@@ -26,7 +26,7 @@ ExhibitHub is a web-based exhibitor management system that allows event organize
 ## ⚙️ Setup Instructions
 
 ```bash
-git clone <repo-link>
+git clone https://github.com/Keerthana-webdev/exhibithub.git
 cd exhibithub
 python -m venv venv
 venv\Scripts\activate
